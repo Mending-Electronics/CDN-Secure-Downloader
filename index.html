@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>CDN Secure Downloader</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/flatly/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Prism -->
+  <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism.css" rel="stylesheet">
+
+  <!-- CodeMirror -->
+  <link href="https://cdn.jsdelivr.net/npm/codemirror/lib/codemirror.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/codemirror/theme/material.css" rel="stylesheet">
+
+  <!-- jsPDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- JSZip -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+  <style>
+    #toast-container {
+      position: fixed;
+      top: 5rem;
+      right: 1rem;
+      z-index: 9999;
+    }
+
+  </style>
+  <style>
+
+    .dropzone {
+      border: 2px dashed var(--bs-primary);
+      padding: 2rem;
+      border-radius: .5rem;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+      background-color: var(--bs-body-bg);
+    }
+    .dropzone.drag-over {
+      background-color: var(--bs-primary-bg-subtle);
+      border-color: var(--bs-primary);
+      box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+    }
+    .dropzone.valid {
+      border-color: var(--bs-success);
+      background-color: var(--bs-success-bg-subtle);
+    }
+    .dropzone.invalid {
+      border-color: var(--bs-danger);
+      background-color: var(--bs-danger-bg-subtle);
+    }
+    .dropzone-sm {
+      padding: 1rem;
+    }
+    .dropzone-sm .bi {
+      font-size: 1.25rem !important;
+    }
+    .dropzone-sm p {
+      font-size: 0.875rem;
+      margin-bottom: 0.25rem;
+    }
+    .dropzone-sm small {
+      font-size: 0.75rem;
+    }
+    .dropzone-md {
+      padding: 2rem;
+    }
+    .dropzone-md .bi {
+      font-size: 1.5rem !important;
+    }
+    .dropzone-lg {
+      padding: 3rem;
+    }
+    .dropzone-lg .bi {
+      font-size: 2.5rem !important;
+    }
+    .dropzone-lg p {
+      font-size: 1.125rem;
+    }
+    .dropzone-lg small {
+      font-size: 0.875rem;
+    }
+    .code-editor-wrapper {
+      display: flex;
+      gap: 1rem;
+      max-height: 300px;
+    }
+    .code-editor-wrapper .preview {
+      overflow: auto;
+      background: #f8f9fa;
+      padding: .5rem;
+    }
+  </style>
+
+<style>
+  /* CodeMirror doit gérer son scroll seul */
+  .CodeMirror {
+    width: 100%;
+
+    resize: vertical;
+  }
+
+  /* Empêche le parent de créer un scroll horizontal supplémentaire */
+    .cm-wrapper {
+
+    overflow: hidden;
+    }
+
+  /* Le sizer doit pouvoir dépasser sans forcer un wrap */
+  .CodeMirror-sizer {
+    min-width: 100%;
+    width: auto !important;
+    
+  }
+</style>
+
+
+
+
+<style>
+
+.router-link-active {
+  border-bottom: 3px solid var(--bs-success);
+  transition: border-color .25s ease, border-bottom-width .25s ease;
+}
+.hover-border {
+  padding-bottom: 3px; /* évite le saut quand la bordure apparaît */
+}
+.hover-border:hover {
+  border-bottom: 3px solid transparent;
+  transition: border-color .25s ease;
+  border-bottom-color: var(--bs-white);
+}
+
+</style>
+
+
+
+
+
+</head>
+
+<body class="">
+
+
+<!-- Vue rooter app -->
+  <div id="app-root">
+    <!-- Vue app -->
+    <div id="app"></div>
+  </div>
+
+
+<!-- Bootstrap 5 Bundle JS -->
+<script src="js/vendor/bootstrap.bundle.min.js"></script>
+<!-- init BS components -->
+<script src="js/bootstrap-components-init.js"></script>
+
+<!-- Vue Global -->
+<script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+<!-- Vue Router -->
+<script src="js/vendor/vue-router.global.prod.js"></script>
+
+
+
+<!-- Prism -->
+<script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-javascript.js"></script>
+
+<!-- CodeMirror -->
+<script src="https://cdn.jsdelivr.net/npm/codemirror/lib/codemirror.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/codemirror/mode/javascript/javascript.js"></script>
+
+<!-- Components Vue (Bootstrap 5)-->
+<script src="./vue/components/Navbar.js"></script>
+<script src="./vue/components/Footer.js"></script>
+<script src="./vue/components/Modale.js"></script>
+<script src="./vue/components/Alert.js"></script>
+<script src="./vue/components/OffCanvas.js"></script>
+<script src="./vue/components/Toast.js"></script>
+<!-- Components Vue (Custom) -->
+<script src="./vue/components/DropZone.js"></script>
+<script src="./vue/components/CodeMirrorEditor.js"></script>
+<script src="./vue/components/PrismEditor.js"></script>
+
+<!-- Views Vue -->
+<script src="./vue/view/HomeView.js"></script>
+<script src="./vue/view/DocumentationView.js"></script>
+<script src="./vue/view/DefineLibrariesView.js"></script>
+<script src="./vue/view/DownloaderView.js"></script>
+<script src="./vue/view/AuditView.js"></script>
+<script src="./vue/view/SearchSafeVersionView.js"></script>
+
+<!-- App Logic -->
+<script src="./vue/app/DownloadLibrairiesApp.js"></script>
+<script src="./vue/app/AuditApp.js"></script>
+<script src="./vue/app/SearchSafeVersionApp.js"></script>
+
+<!-- Router Vue -->
+<script src="vue/router/home-router.js"></script>
+
+<!-- App Vue (global init)-->
+<script src="./vue/app.js"></script>
+
+</body>
+</html>

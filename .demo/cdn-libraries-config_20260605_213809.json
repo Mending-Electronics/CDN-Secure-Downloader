@@ -1,0 +1,118 @@
+{
+  "version": "1.0",
+  "createdAt": "2026-06-05T19:38:09.773Z",
+  "libraries": [
+    {
+      "name": "Bootstrap",
+      "version": "5.3.8",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js",
+      "integrity": "sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw==",
+      "type": "js"
+    },
+    {
+      "name": "Bootstrap",
+      "version": "5.3.8",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css",
+      "integrity": "sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==",
+      "type": "css"
+    },
+    {
+      "name": "Bootstrap",
+      "version": "5.3.8",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap-reboot.min.css",
+      "integrity": "sha512-99XlObZBl5dbDC1T5YLUShB5GxlnFpilkme4bwFVENsJkTvb0fkagArXjEkA/iBSFCuCfuicaqJO/dOm3Cb//g==",
+      "type": "css"
+    },
+    {
+      "name": "Vue",
+      "version": "3.5.22",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/vue/3.5.22/vue.global.min.js",
+      "integrity": "sha512-9pgCGZQFu7n9zOnAzjxPAWt6Fv23ZyzXUK4wul+72qKUIb9lq5ljNRQaXg/qR7PbXyh0nVuNtg/FwmBtPPqLPQ==",
+      "type": "js"
+    },
+    {
+      "name": "Vue",
+      "version": "3.5.22",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/vue/3.5.22/vue.global.prod.min.js",
+      "integrity": "sha512-Y9sKU0AwzWRxKSLd2i35LuDpUdHY/E9tJrKG0mxw0qYQ75VVgGYazIUQPwKhFK9vGO3jIgAtxLiSq8GQ7PDfUg==",
+      "type": "js"
+    },
+    {
+      "name": "Vue-router",
+      "version": "4.5.1",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/vue-router/4.5.1/vue-router.global.min.js",
+      "integrity": "sha512-oDYdpqYhhR3u8OV10ZtJunnfuZzTADbwooROd4Wvwr1qvXYmtfbL2Sl52c0G6aSZbqFMEffXNiJOxDuNmct5QQ==",
+      "type": "js"
+    },
+    {
+      "name": "Vue-router",
+      "version": "4.5.1",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/vue-router/4.5.1/vue-router.global.prod.min.js",
+      "integrity": "sha512-i50CrIadpw9BRJU+Pxv3PUFFBR6BYIPo3Bqgh9W0ml97SKX9w9tXxuDm4Hn2l12yMLMKfUS0OWWb0qbSDVi45A==",
+      "type": "js"
+    },
+    {
+      "name": "Bootstrap-icons",
+      "version": "1.13.1",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css",
+      "integrity": "sha512-t7Few9xlddEmgd3oKZQahkNI4dS6l80+eGEzFQiqtyVYdvcSG2D3Iub77R20BdotfRPA9caaRkg1tyaJiPmO0g==",
+      "type": "css"
+    },
+    {
+      "name": "Prism",
+      "version": "1.30.0",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/prism/1.30.0/themes/prism.min.css",
+      "integrity": "sha512-tN7Ec6zAFaVSG3TpNAKtk4DOHNpSwKHxxrsiw4GHKESGPs5njn/0sMCUMl2svV4wo4BK/rCP7juYz+zx+l6oeQ==",
+      "type": "css"
+    },
+    {
+      "name": "Codemirror",
+      "version": "6.65.7",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/codemirror/6.65.7/codemirror.min.css",
+      "integrity": "sha512-uf06llspW44/LZpHzHT6qBOIVODjWtv4MxCricRxkzvopAlSWnTf6hpZTFxuuZcuNE9CBQhqE0Seu1CoRk84nQ==",
+      "type": "css"
+    },
+    {
+      "name": "jsPdf",
+      "version": "2.5.1",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js",
+      "integrity": "sha512-qZvrmS2ekKPF2mSznTQsxqPgnpkI4DNTlrdUmTzrDgektczlKNRRhy5X5AAOnx5S09ydFYWWNSfcEqDTTHgtNA==",
+      "type": "js"
+    },
+    {
+      "name": "jsZip",
+      "version": "3.10.1",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js",
+      "integrity": "sha512-XMVd28F1oH/O71fzwBnV7HucLxVwtxf26XV8P4wPk26EDxuGZ91N8bsOttmnomcCD3CS5ZMRL50H0GgOHvegtg==",
+      "type": "js"
+    },
+    {
+      "name": "Three.js",
+      "version": "0.180.0",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.180.0/three.module.min.js",
+      "integrity": "sha512-3WHNbkhgeTxXLavPUJlGJ2fTbU/eFp4Ezppd9/6iVgrDCzIRpgkGEaFau9aLuNCxGsBnqrKja6fHYbHiTG5Q6g==",
+      "type": "js"
+    },
+    {
+      "name": "Qrcodejs",
+      "version": "1.0.0",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js",
+      "integrity": "sha512-CNgIRecGo7nphbeZ04Sc13ka07paqdeTu0WR1IM4kNcpmBAUSHSQX0FslNhTDadL4O5SAGapGt4FodqL8My0mA==",
+      "type": "js"
+    },
+    {
+      "name": "Xlsx",
+      "version": "0.18.5",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js",
+      "integrity": "sha512-r22gChDnGvBylk90+2e/ycr3RVrDi8DIOkIGNhJlKfuyQM4tIRAI062MaV8sfjQKYVGjOBaZBOA87z+IhZE9DA==",
+      "type": "js"
+    },
+    {
+      "name": "Chart.js",
+      "version": "4.5.0",
+      "cdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.0/chart.umd.min.js",
+      "integrity": "sha512-Y51n9mtKTVBh3Jbx5pZSJNDDMyY+yGe77DGtBPzRlgsf/YLCh13kSZ3JmfHGzYFCmOndraf0sQgfM654b7dJ3w==",
+      "type": "js"
+    }
+  ]
+}
